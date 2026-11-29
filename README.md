@@ -1,6 +1,6 @@
 # Lethal Company: optimization mods installer
 
-[Русская версия](README.ru.md)
+[Русская версия](README_RU.md)
 
 A Windows script that installs a set of performance mods for Lethal Company (Steam version) with BepInEx. It downloads the mods from [Thunderstore](https://thunderstore.io) and sets them up in the game folder automatically.
 
