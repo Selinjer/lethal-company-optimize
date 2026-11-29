@@ -2,6 +2,8 @@
 
 [Русская версия](README_RU.md)
 
+Recent versions of Lethal Company can suffer from frequent stuttering, short freezes, and sudden FPS drops — even on powerful PCs. This project was created to make the game run more smoothly and improve performance without having to search for, download, and configure optimization mods manually.
+
 A Windows script that installs a set of performance mods for Lethal Company (Steam version) with BepInEx. It downloads the mods from [Thunderstore](https://thunderstore.io) and sets them up in the game folder automatically.
 
 ## Requirements
